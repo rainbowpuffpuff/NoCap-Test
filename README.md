@@ -142,6 +142,21 @@ Then send us your .bundle file to hey(at)bottlecapai.com with subject in format:
 At this moment, we are interested mainly in candidates willing to relocate to Prague. (If you’re an exceptional fit, we’re happy to discuss possible support options.)
 
 ---
+
+## Our public solution package (this fork)
+
+Self-paced evidence for a **Muon + B32 + timing-cheap split-QKV** stack that first-crosses val ≤ 3.3821 ~**8%** faster than a sealed stock AdamW baseline (**F1_seal**, \(T\)=3.866 h) on **A100-SXM4-40GB · torch 2.13**, three seeds.
+
+| Entry | Link |
+|-------|------|
+| Results (hardware / timing / honesty) | [`RESULTS.md`](RESULTS.md) |
+| Package index | [`solution/`](solution/) |
+| Recompute from CSVs | `python solution/recompute.py` |
+| Writeup site | https://nocap.think2earn.com |
+
+Upstream baseline files at the repo root (`train_gpt2.py`, `run.sh`) are unchanged. Operator Modal configs and research archives are **not** in this public package.
+
+---
 ## Technical Notes
 
 While this project is designed to run on **1 GPU**, there are a few things to keep in mind:
